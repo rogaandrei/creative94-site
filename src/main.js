@@ -1,4 +1,5 @@
 import './projects.js';
+import { renderTestimonials } from './testimonials.js';
 /* ============ CONTENT / I18N ============ */
 const I18N = {
 en:{
@@ -7,18 +8,18 @@ en:{
  "hero.tag":'No generic websites. No empty promises. <span class="muted">Just senior design that helps your brand look sharp and your business grow.</span>',
  "hero.founder":"Founder","cta.talk":"Let's talk","cta.start":"Get started","cta.quote":"Get a quote",
  "clients.eb":"Our clients","clients.note":"Trusted by enterprise brands &amp; startups",
- "pm.case":"Case study","proj.eb":"Selected work","proj.title":"Projects.","proj.intro":"We've helped enterprise brands and startups look sharper and grow. Here are a few selected projects.","proj.c1":"/ Brand &amp; Digital","proj.c2":"/ Design &amp; Web","proj.c3":"/ Brand &amp; Visual","proj.c4":"/ SaaS Product UI",
- "why.eb":"Why Creative94","why.title":'Senior craft on every project, <span class="muted">with a focus on design that actually works.</span>',
+ "pm.case":"Case study","proj.eb":"Selected work","proj.title":"Projects.","proj.intro":"We've helped enterprise brands and startups look sharper and grow. Here are a few selected projects.","proj.c1":"/ Brand &amp; Product","proj.c2":"/ Brand Identity","proj.c3":"/ SaaS Landing Page","proj.c4":"/ Brand Identity","proj.c5":"/ Website &amp; Dashboard","proj.c6":"/ SaaS Brand &amp; UI",
+ "tm.eb":"Testimonials","tm.title":"Experiences.","tm.unit":"/yrs","tm.text":'Designing brands, websites and products <span class="muted">for enterprise clients and startups across Europe.</span>',"tm.trust1":"Trusted by","tm.trust2":"enterprise brands &amp; startups","tm.btn":"Start a project","why.eb":"Why Creative94","why.title":'Senior craft on every project, <span class="muted">with a focus on design that actually works.</span>',
  "why.p":'<b>No fluff, just results.</b> <span class="muted">Strategy, identity, interface and build — handled by one senior team, so nothing gets lost between handoffs.</span>',
  "why.s1":"Years of design experience","why.s2":"Disciplines under one roof","why.s3":"Direct work with a senior designer","why.s4":"Bilingual studio, global clients",
- "svc.eb":"What we do","svc.title":"Services.",
+ "svc.eb":"What we do","svc.cats":"Categories","svc.title":"Services.",
  "appr.side":"Every project is designed for long-term success.",
  "appr.lead":'<span class="muted">Our approach is simple:</span> clarity, speed and craft — every pixel and every line of code serves a clear purpose.',
  "appr.p":"We don't overpromise or hide behind buzzwords. We design brands and build websites that are easy to use, easy to update and built to grow with you.",
  "faq.p":"Got questions? Here's everything you need to know about working with Creative94.",
- "form.h":'Have a project <span class="muted">in mind?</span>',"form.name":"Your name*","form.name_ph":"John Doe","form.type":"Project type","form.msg":"Message","form.msg_ph":"Tell us about your project","form.send":"Send message","form.tiny":"By sending, you agree to be contacted about your request.",
+ "form.h":'Have a project <span class="muted">in mind?</span>',"form.name":"Your name*","form.name_ph":"John Doe","form.type":"Project type","form.msg":"Message","form.msg_ph":"Your message","form.send":"Send Message","form.tiny":'By submitting, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.',
  "form.types":["Brand identity","Website (Webflow)","UI/UX / product","Something else"],
- "talk.t":"Let's talk.","talk.p":'Tell us about your project <span class="muted">— a brand, a website, a product or something in between.</span>',"talk.f1":"Free 30-min intro call","talk.f2":"Reply within 1 business day",
+ "talk.t":"Let’s talk.","talk.p":'Tell us about your project<span class="muted">—whether it’s a brand, a website or a product.</span>',"talk.f1":"Quick response.","talk.f1p":"If you’re ready to create and collaborate, we’d love to hear from you.","talk.ask":"Ask directly","talk.f2":"Clear next steps.","talk.f2p":"After the first call, we’ll send you a clear plan and timeline.",
  "f.nav":"Navigation","f.home":"Home","f.legal":"Privacy policy · Terms",
  services:[
   ["Brand identity","Logos, visual systems and brand guidelines that make you recognisable everywhere — from packaging to product.",["Strategy","Logo","Visual identity","Guidelines"]],
@@ -35,18 +36,18 @@ ro:{
  "hero.tag":'Fără site-uri generice. Fără promisiuni goale. <span class="muted">Doar design senior care face brandul tău să arate impecabil și afacerea să crească.</span>',
  "hero.founder":"Fondator","cta.talk":"Hai să vorbim","cta.start":"Începe acum","cta.quote":"Cere o ofertă",
  "clients.eb":"Clienții noștri","clients.note":"Branduri enterprise &amp; startup-uri care au avut încredere",
- "pm.case":"Studiu de caz","proj.eb":"Lucrări selectate","proj.title":"Proiecte.","proj.intro":"Am ajutat branduri enterprise și startup-uri să arate mai bine și să crească. Iată câteva proiecte selectate.","proj.c1":"/ Brand &amp; Digital","proj.c2":"/ Design &amp; Web","proj.c3":"/ Brand &amp; Vizual","proj.c4":"/ UI Produs SaaS",
- "why.eb":"De ce Creative94","why.title":'Calitate senior în fiecare proiect, <span class="muted">cu accent pe design care chiar funcționează.</span>',
+ "pm.case":"Studiu de caz","proj.eb":"Lucrări selectate","proj.title":"Proiecte.","proj.intro":"Am ajutat branduri enterprise și startup-uri să arate mai bine și să crească. Iată câteva proiecte selectate.","proj.c1":"/ Brand &amp; Produs","proj.c2":"/ Identitate de brand","proj.c3":"/ Landing page SaaS","proj.c4":"/ Identitate de brand","proj.c5":"/ Website &amp; Dashboard","proj.c6":"/ Brand &amp; UI SaaS",
+ "tm.eb":"Testimoniale","tm.title":"Experiențe.","tm.unit":"/ani","tm.text":'Design de branduri, site-uri și produse <span class="muted">pentru clienți enterprise și startup-uri din toată Europa.</span>',"tm.trust1":"De încredere pentru","tm.trust2":"branduri enterprise &amp; startup-uri","tm.btn":"Începe un proiect","why.eb":"De ce Creative94","why.title":'Calitate senior în fiecare proiect, <span class="muted">cu accent pe design care chiar funcționează.</span>',
  "why.p":'<b>Fără vorbe goale, doar rezultate.</b> <span class="muted">Strategie, identitate, interfață și implementare — gestionate de o singură echipă senioră, fără pierderi între predări.</span>',
  "why.s1":"Ani de experiență în design","why.s2":"Discipline sub un singur acoperiș","why.s3":"Lucrezi direct cu un designer senior","why.s4":"Studio bilingv, clienți globali",
- "svc.eb":"Ce facem","svc.title":"Servicii.",
+ "svc.eb":"Ce facem","svc.cats":"Categorii","svc.title":"Servicii.",
  "appr.side":"Fiecare proiect e gândit pentru succes pe termen lung.",
  "appr.lead":'<span class="muted">Abordarea noastră e simplă:</span> claritate, viteză și meșteșug — fiecare pixel și fiecare linie de cod au un scop clar.',
  "appr.p":"Nu promitem prea mult și nu ne ascundem după buzzword-uri. Creăm branduri și site-uri ușor de folosit, ușor de actualizat și gândite să crească odată cu tine.",
  "faq.p":"Ai întrebări? Aici găsești tot ce trebuie să știi despre colaborarea cu Creative94.",
- "form.h":'Ai un proiect <span class="muted">în minte?</span>',"form.name":"Numele tău*","form.name_ph":"Ion Popescu","form.type":"Tip de proiect","form.msg":"Mesaj","form.msg_ph":"Spune-ne despre proiectul tău","form.send":"Trimite mesajul","form.tiny":"Trimițând, ești de acord să fii contactat în legătură cu cererea ta.",
+ "form.h":'Ai un proiect <span class="muted">în minte?</span>',"form.name":"Numele tău*","form.name_ph":"Ion Popescu","form.type":"Tip de proiect","form.msg":"Mesaj","form.msg_ph":"Mesajul tău","form.send":"Trimite mesajul","form.tiny":'Trimițând, ești de acord cu <a href="#">Termenii</a> și <a href="#">Politica de confidențialitate</a>.',
  "form.types":["Identitate de brand","Site (Webflow)","UI/UX / produs","Altceva"],
- "talk.t":"Hai să vorbim.","talk.p":'Povestește-ne despre proiectul tău <span class="muted">— un brand, un site, un produs sau ceva între ele.</span>',"talk.f1":"Apel introductiv gratuit, 30 min","talk.f2":"Răspuns în 1 zi lucrătoare",
+ "talk.t":"Hai să vorbim.","talk.p":'Povestește-ne despre proiectul tău<span class="muted">—fie că e un brand, un site sau un produs.</span>',"talk.f1":"Răspuns rapid.","talk.f1p":"Dacă ești gata să creăm și să colaborăm, ne-ar plăcea să auzim de la tine.","talk.ask":"Scrie-mi direct","talk.f2":"Pași clari.","talk.f2p":"După primul apel, primești un plan și un calendar clar.",
  "f.nav":"Navigare","f.home":"Acasă","f.legal":"Politica de confidențialitate · Termeni",
  services:[
   ["Identitate de brand","Logo-uri, sisteme vizuale și ghiduri de brand care te fac recognoscibil peste tot — de la ambalaj la produs.",["Strategie","Logo","Identitate vizuală","Brand book"]],
@@ -62,15 +63,22 @@ let lang='en';
 const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
 
 function renderLists(){
+  renderTestimonials(lang);
   const t=I18N[lang];
   $('#svc').innerHTML=t.services.map((s,i)=>`
     <div class="svc${i===0?' open':''}">
-      <button class="svc-btn" aria-expanded="${i===0}"><span class="num">(00${i+1})</span><span class="nm">${s[0]}</span><span class="pl"></span></button>
-      <div class="svc-body"><div><div class="svc-inner"><p>${s[1]}</p><ul>${s[2].map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div>
+      <span class="svc-num">(00${i+1})</span>
+      <div class="svc-main">
+        <button class="svc-btn" aria-expanded="${i===0}"><span class="nm">${s[0]}</span><span class="pl" aria-hidden="true"></span></button>
+        <div class="svc-body"><div><div class="svc-inner">
+          <div class="svc-imgs" aria-hidden="true">${[1,2,3].map(k=>`<img src="/img/services/s${i+1}-${k}.jpg" alt="" loading="lazy">`).join('')}</div>
+          <div class="svc-text"><h3>${s[0]}</h3><p>${s[1]}</p></div>
+          <div class="svc-cats"><small>${t['svc.cats']}</small><ul>${s[2].map(x=>`<li>${x}</li>`).join('')}<li class="svc-more">${s[2].length}+</li></ul></div>
+        </div></div></div>
+      </div>
     </div>`).join('');
   $('#faq').innerHTML=t.faq.map((q,i)=>`
     <div class="q${i===0?' open':''}"><button aria-expanded="${i===0}">${q[0]}<i></i></button><div class="a"><div><p>${q[1]}</p></div></div></div>`).join('');
-  $('#ptype').innerHTML=t["form.types"].map(x=>`<option>${x}</option>`).join('');
 }
 function setLang(l){
   lang=l; document.documentElement.lang=l;
@@ -86,7 +94,7 @@ function setLang(l){
 /* accordions (delegated) */
 document.addEventListener('click',e=>{
   const b=e.target.closest('.svc-btn,.q>button'); if(!b) return;
-  const item=b.parentElement, open=!item.classList.contains('open');
+  const item=b.closest('.svc,.q'), open=!item.classList.contains('open');
   $$(':scope>div',item.parentElement).forEach(x=>{x.classList.remove('open');$('button',x).setAttribute('aria-expanded',false)});
   if(open){item.classList.add('open');b.setAttribute('aria-expanded',true)}
 });
@@ -99,7 +107,7 @@ $$('#mm a').forEach(a=>a.onclick=()=>document.body.classList.remove('menu-open')
 $('#form').onsubmit=e=>{
   e.preventDefault(); const f=new FormData(e.target);
   const body=`${f.get('msg')||''}\n\n— ${f.get('name')} (${f.get('email')})`;
-  location.href=`mailto:hello@creative94.com?subject=${encodeURIComponent('New project: '+f.get('type'))}&body=${encodeURIComponent(body)}`;
+  location.href=`mailto:hello@creative94.com?subject=${encodeURIComponent('New project — '+f.get('name'))}&body=${encodeURIComponent(body)}`;
 };
 
 /* scroll reveal */
