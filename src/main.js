@@ -143,3 +143,16 @@ document.querySelectorAll('.logo, a[href="#top"]').forEach(a=>a.addEventListener
   window.scrollTo({top:0,behavior:'smooth'});
   history.replaceState(null,'',location.pathname);
 }));
+
+/* in-page links: smooth scroll without adding #hash to the URL (so refresh always starts at the top) */
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]'); if(!a||e.defaultPrevented) return;
+  const id=a.getAttribute('href').slice(1); const t=id&&document.getElementById(id); if(!t) return;
+  e.preventDefault(); document.body.classList.remove('menu-open');
+  t.scrollIntoView({behavior:'smooth',block:'start'});
+});
+/* on load / refresh: always start at the top */
+addEventListener('load',()=>{
+  if(location.hash) history.replaceState(null,'',location.pathname+location.search);
+  scrollTo(0,0);
+});
