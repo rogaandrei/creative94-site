@@ -1,3 +1,4 @@
+import './interactions.js';
 import './projects.js';
 import { renderTestimonials } from './testimonials.js';
 /* ============ CONTENT / I18N ============ */

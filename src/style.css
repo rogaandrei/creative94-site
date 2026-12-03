@@ -620,3 +620,43 @@ html.pm-lock{overflow:hidden}
 .contact{background:#0b0b0b;overflow:hidden}
 .contact>.contact-video{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;pointer-events:none;
   filter:invert(1) grayscale(1) contrast(1.15) brightness(.85)}
+
+/* ================= INTERACTIONS (fx-*) ================= */
+/* scroll: words, stagger, parallax */
+.fx-scroll .w{transition:opacity .15s linear}
+.fx-scroll .st{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease) var(--d,0ms),transform .9s var(--ease) var(--d,0ms)}
+.fx-scroll .st.st-in{opacity:1;transform:none}
+.fx-scroll .proj-media.has-img .proj-img{transform:translateY(var(--py,0)) scale(1.12);transition:transform .9s var(--ease)}
+.fx-scroll .proj:hover .proj-media.has-img .proj-img{transform:translateY(var(--py,0)) scale(1.18)}
+.hero-video{transition:transform .2s linear}
+
+/* hover */
+.roll{display:inline-flex;flex-direction:column;height:1.25em;overflow:hidden;vertical-align:top;line-height:1.25}
+.roll>span{transition:transform .5s var(--ease)}
+.fx-hover .nav-links a:hover .roll>span{transform:translateY(-100%)}
+.fx-hover .nav-links a::after{display:none}
+.pill,.svc-start,.tm-btn,.form button,.pm-close,.svc-btn .pl{transition:transform .35s var(--ease),background .3s}
+.fx-hover .client{transition:transform .5s var(--ease),box-shadow .5s var(--ease),background .4s}
+.fx-hover .client:hover{transform:translateY(-6px);box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
+.fx-hover .tm-card{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.fx-hover .tm-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.fx-hover .stat{transition:background .4s var(--ease),color .4s var(--ease)}
+.fx-hover .stat:hover{background:var(--ink);color:#fff}
+.fx-hover .stat:hover .idx{color:rgba(255,255,255,.5)}
+.fx-hover .svc-btn .nm{transition:transform .5s var(--ease),opacity .3s}
+.fx-hover .svc:not(.open) .svc-btn:hover .nm{transform:translateX(12px)}
+.fx-hover .svc:not(.open) .svc-btn:hover .pl{background:#fff}
+.fx-hover .svc:not(.open) .svc-btn:hover .pl::before,.fx-hover .svc:not(.open) .svc-btn:hover .pl::after{background:#0b0b0b}
+.fx-hover .q{transition:background .3s}
+.fx-hover .q:not(.open):hover{background:#fafafa}
+.fx-hover .proj-bar b{transition:transform .5s var(--ease)}
+.fx-hover .proj:hover .proj-bar b{transform:translateX(6px)}
+.fx-hover .f-col a{transition:transform .4s var(--ease),opacity .3s}
+.fx-hover .f-col a:hover{transform:translateX(6px);opacity:.6}
+
+/* nav */
+.nav{transition:transform .5s var(--ease)}
+.fx-nav .nav.nav-hide{transform:translateY(-100%)}
+.scroll-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ink);transform-origin:0 50%;transform:scaleX(0);display:none}
+.fx-nav .scroll-bar{display:block}
+@media (prefers-reduced-motion:reduce){.st{opacity:1!important;transform:none!important}}

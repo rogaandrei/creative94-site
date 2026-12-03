@@ -96,23 +96,24 @@ export const PROJECTS = {
   },
   emma: {
     name: 'Emma',
+    // Images: Figma "Zaporojan Nicu - Proiecte" → pages "[SAAS] EMMA - Dashboard" / "Website" + Dribbble (website page)
     cover: '/img/projects/emma-cover.jpg',
-    gallery: ['/img/projects/emma-1.jpg', '/img/projects/emma-2.jpg'],
+    gallery: ['/img/projects/emma-2.jpg', '/img/projects/emma-1.jpg', '/img/projects/emma-3.jpg', '/img/projects/emma-4.jpg', '/img/projects/emma-5.jpg', '/img/projects/emma-6.jpg'],
     galleryFull: true,
     url: 'https://dribbble.com/shots/26816340-Emma-Website-Clean-Cybersecurity-SaaS-UI-and-Dashboard-Experie', urlType: 'dribbble',
     en: {
-      industry: 'Cybersecurity · SaaS',
-      scope: ['Website', 'Dashboard UI', 'Branding'],
-      intro: 'Emma is a SaaS Operations platform that helps IT teams centralise data protection and maximise operational efficiency. The project covers its website, dashboard experience and visual identity.',
+      industry: 'IT infrastructure monitoring · SaaS',
+      scope: ['Branding', 'Website', 'Dashboard UI', 'Mobile & tablet'],
+      intro: 'Emma is a SaaS platform for simple, secure IT infrastructure and network monitoring — giving IT teams a complete view of their hybrid infrastructure, no matter how complex. The project covers the brand, the marketing website and the product dashboard.',
       focus: 'Communicating trust and product sophistication in cybersecurity — without feeling cold.',
-      approach: 'Strong typography, balanced spacing and a refined dashboard preview. Rounded shapes create a softer interaction, quiet blue tones communicate trust and stability, and subtle gradients add depth without visual pressure — a confident, structured layout designed to support, not overwhelm.'
+      approach: 'A shield-shaped “e” mark and a dark interface with glowing blue accents set the tone. The dashboard covers device monitoring, latency and availability, users, roles, tenants, events and alerts, with responsive views for tablet and mobile. The website — platform overview, main modules, use cases, pricing and FAQ, on desktop and mobile — keeps the same calm, structured language: rounded shapes, quiet blue tones, subtle gradients and generous spacing, designed to support, not overwhelm.'
     },
     ro: {
-      industry: 'Securitate cibernetică · SaaS',
-      scope: ['Website', 'UI dashboard', 'Branding'],
-      intro: 'Emma este o platformă de SaaS Operations care ajută echipele IT să centralizeze protecția datelor și să-și crească eficiența operațională. Proiectul include website-ul, experiența de dashboard și identitatea vizuală.',
+      industry: 'Monitorizare infrastructură IT · SaaS',
+      scope: ['Branding', 'Website', 'UI dashboard', 'Mobil & tabletă'],
+      intro: 'Emma este o platformă SaaS pentru monitorizarea simplă și sigură a infrastructurii IT și a rețelei — oferă echipelor IT o imagine completă asupra infrastructurii hibride, oricât de complexă ar fi. Proiectul include brandul, website-ul de prezentare și dashboard-ul produsului.',
       focus: 'Încredere și produs sofisticat în securitate cibernetică — fără o senzație rece.',
-      approach: 'Tipografie puternică, spațiere echilibrată și o previzualizare rafinată a dashboard-ului. Formele rotunjite fac interacțiunea mai prietenoasă, tonurile de albastru calm transmit încredere și stabilitate, iar degradeurile subtile adaugă profunzime fără presiune vizuală — un layout sigur și structurat, gândit să ajute, nu să copleșească.'
+      approach: 'Simbolul „e” în formă de scut și interfața întunecată cu accente albastre luminoase dau tonul. Dashboard-ul acoperă monitorizarea dispozitivelor, latența și disponibilitatea, utilizatorii, rolurile, tenanții, evenimentele și alertele, cu variante pentru tabletă și mobil. Website-ul — prezentarea platformei, modulele principale, cazuri de utilizare, prețuri și FAQ, pe desktop și mobil — păstrează același limbaj calm și structurat: forme rotunjite, tonuri de albastru liniștite, degradeuri subtile și spațiere generoasă, gândit să ajute, nu să copleșească.'
     }
   },
   evidra: {
