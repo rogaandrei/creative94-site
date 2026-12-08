@@ -98,7 +98,7 @@ const bar = document.createElement('div'); bar.className = 'scroll-bar'; nav.app
 let lastY = scrollY;
 
 /* ---------- main loop ---------- */
-const hero = document.querySelector('.hero-card'), wordmark = document.querySelector('.wordmark'), heroVid = document.querySelector('.hero-video');
+const hero = document.querySelector('.hero-card'), wordmark = document.querySelector('.hero-center') || document.querySelector('.wordmark'), heroVid = document.querySelector('.hero-video');
 function frame() {
   const vh = innerHeight, y = scrollY;
 

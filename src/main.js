@@ -1,4 +1,5 @@
 import './interactions.js';
+import './wordmark-particles.js';
 import './projects.js';
 import { renderTestimonials } from './testimonials.js';
 /* ============ CONTENT / I18N ============ */

@@ -660,3 +660,21 @@ html.pm-lock{overflow:hidden}
 .scroll-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ink);transform-origin:0 50%;transform:scaleX(0);display:none}
 .fx-nav .scroll-bar{display:block}
 @media (prefers-reduced-motion:reduce){.st{opacity:1!important;transform:none!important}}
+
+/* ===== Hero: no video, wordmark centered ===== */
+.hero-card{position:relative}
+.hero-center{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:2}
+.hero .hero-card>.hero-center{position:absolute;z-index:2}
+.hero-center .wordmark{font-size:min(300px,calc((100vw - 120px) / 5));margin:0;text-align:center;white-space:nowrap}
+.hero-top{grid-template-columns:minmax(0,1fr) var(--rc)}
+.hero-top .hero-services{grid-column:2}
+@media (max-width:1000px){
+  .hero .hero-card>.hero-center{position:relative;inset:auto;order:-1;padding:40px 0 30px}
+  .hero-center .wordmark{font-size:clamp(64px,17vw,200px)}
+  .hero-top{grid-template-columns:1fr}.hero-top .hero-services{grid-column:1;width:auto}
+}
+
+/* hero wordmark particles */
+.wm-canvas{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
+.hero-center.wm-on .wordmark{color:transparent}
+.hero-center .wordmark{position:relative;z-index:1}
