@@ -145,7 +145,7 @@ const ORDER = Object.keys(PROJECTS);
 const pm = document.getElementById('pm');
 const body = document.getElementById('pm-body');
 const panel = pm.querySelector('.pm-panel');
-let current = null, lastFocus = null;
+let current = null, lastFocus = null, closeTimer = 0;
 
 const lang = () => (document.documentElement.lang === 'ro' ? 'ro' : 'en');
 
@@ -195,8 +195,10 @@ function render(id) {
 
 function open(id) {
   lastFocus = document.activeElement;
+  clearTimeout(closeTimer);                       // reopening during the close animation
   render(id);
   pm.hidden = false;
+  panel.scrollTop = 0;                            // always start from the top of the case study
   document.documentElement.classList.add('pm-lock');
   requestAnimationFrame(() => requestAnimationFrame(() => pm.classList.add('open')));
   panel.focus({ preventScroll: true });
@@ -206,9 +208,15 @@ function close() {
   if (pm.hidden) return;
   pm.classList.remove('open');
   document.documentElement.classList.remove('pm-lock');
-  const done = () => { pm.hidden = true; current = null; };
-  matchMedia('(prefers-reduced-motion: reduce)').matches ? done() : setTimeout(done, 550);
-  if (lastFocus) lastFocus.focus({ preventScroll: true });
+  const done = () => { pm.hidden = true; current = null; panel.scrollTop = 0; body.innerHTML = ''; };
+  matchMedia('(prefers-reduced-motion: reduce)').matches ? done() : (closeTimer = setTimeout(done, 550));
+  if (lastFocus) {
+    // give focus back to the card (keyboard users) but without drawing the focus ring after closing
+    const el = lastFocus;
+    el.classList.add('no-ring');
+    el.focus({ preventScroll: true });
+    el.addEventListener('blur', () => el.classList.remove('no-ring'), { once: true });
+  }
 }
 
 document.addEventListener('click', e => {

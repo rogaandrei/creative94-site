@@ -675,6 +675,11 @@ html.pm-lock{overflow:hidden}
 }
 
 /* hero wordmark particles */
-.wm-canvas{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
+.wm-canvas{position:absolute;left:0;top:0;pointer-events:none;z-index:0;image-rendering:pixelated}
 .hero-center.wm-on .wordmark{color:transparent}
 .hero-center .wordmark{position:relative;z-index:1}
+
+/* project modal: same side padding as the main page (36px, centered max 1520px on wide screens, 20px on mobile) */
+.pm-top,.pm-body{padding-left:max(var(--inset),calc((100% - var(--maxw)) / 2));padding-right:max(var(--inset),calc((100% - var(--maxw)) / 2))}
+
+.no-ring:focus,.no-ring:focus-visible{outline:none!important}
