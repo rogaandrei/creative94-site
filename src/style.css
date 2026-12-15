@@ -683,3 +683,14 @@ html.pm-lock{overflow:hidden}
 .pm-top,.pm-body{padding-left:max(var(--inset),calc((100% - var(--maxw)) / 2));padding-right:max(var(--inset),calc((100% - var(--maxw)) / 2))}
 
 .no-ring:focus,.no-ring:focus-visible{outline:none!important}
+
+/* why: statement aligned with the 4 stat cards */
+.why .statement{grid-column:6/13}
+@media (max-width:1000px){.why .statement{grid-column:7/13}}
+@media (max-width:700px){.why .statement{grid-column:1/-1}}
+
+/* no icons in front of section labels (eyebrows) */
+.eyebrow::before,.dark .eyebrow::before{display:none}
+.eyebrow{gap:0}
+.svc-eb i{display:none}
+.svc-eb{gap:0}
