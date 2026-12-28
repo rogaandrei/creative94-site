@@ -1,5 +1,6 @@
 import './interactions.js';
 import './wordmark-particles.js';
+import './hero-scroll.js';
 import './projects.js';
 import { renderTestimonials } from './testimonials.js';
 /* ============ CONTENT / I18N ============ */
