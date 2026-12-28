@@ -20,10 +20,10 @@ en:{
  "appr.lead":'<span class="muted">Our approach is simple:</span> clarity, speed and craft — every pixel and every line of code serves a clear purpose.',
  "appr.p":"We don't overpromise or hide behind buzzwords. We design brands and build websites that are easy to use, easy to update and built to grow with you.",
  "faq.p":"Got questions? Here's everything you need to know about working with Creative94.",
- "form.h":'Have a project <span class="muted">in mind?</span>',"form.name":"Your name*","form.name_ph":"John Doe","form.type":"Project type","form.msg":"Message","form.msg_ph":"Your message","form.send":"Send Message","form.tiny":'By submitting, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.',
+ "form.h":'Have a project <span class="muted">in mind?</span>',"form.name":"Your name*","form.name_ph":"John Doe","form.type":"Project type","form.msg":"Message","form.msg_ph":"Your message","form.send":"Send Message","form.tiny":'By submitting, you agree to our <a href="/terms.html">Terms</a> and <a href="/privacy.html">Privacy Policy</a>.',
  "form.types":["Brand identity","Website (Webflow)","UI/UX / product","Something else"],
  "talk.t":"Let’s talk.","talk.p":'Tell us about your project<span class="muted">—whether it’s a brand, a website or a product.</span>',"talk.f1":"Quick response.","talk.f1p":"If you’re ready to create and collaborate, we’d love to hear from you.","talk.ask":"Ask directly","talk.f2":"Clear next steps.","talk.f2p":"After the first call, we’ll send you a clear plan and timeline.",
- "f.nav":"Navigation","f.home":"Home","f.legal":"Privacy policy · Terms",
+ "f.nav":"Navigation","f.home":"Home","f.legal":'<a href="/privacy.html">Privacy policy</a> · <a href="/terms.html">Terms</a>',
  services:[
   ["Brand identity","Logos, visual systems and brand guidelines that make you recognisable everywhere — from packaging to product.",["Strategy","Logo","Visual identity","Guidelines"]],
   ["UI/UX &amp; product design","Interfaces for SaaS, apps and dashboards: research, flows, design systems and pixel-perfect handoff.",["Research","Wireframes","Design systems","Prototyping"]],
@@ -48,10 +48,10 @@ ro:{
  "appr.lead":'<span class="muted">Abordarea noastră e simplă:</span> claritate, viteză și meșteșug — fiecare pixel și fiecare linie de cod au un scop clar.',
  "appr.p":"Nu promitem prea mult și nu ne ascundem după buzzword-uri. Creăm branduri și site-uri ușor de folosit, ușor de actualizat și gândite să crească odată cu tine.",
  "faq.p":"Ai întrebări? Aici găsești tot ce trebuie să știi despre colaborarea cu Creative94.",
- "form.h":'Ai un proiect <span class="muted">în minte?</span>',"form.name":"Numele tău*","form.name_ph":"Ion Popescu","form.type":"Tip de proiect","form.msg":"Mesaj","form.msg_ph":"Mesajul tău","form.send":"Trimite mesajul","form.tiny":'Trimițând, ești de acord cu <a href="#">Termenii</a> și <a href="#">Politica de confidențialitate</a>.',
+ "form.h":'Ai un proiect <span class="muted">în minte?</span>',"form.name":"Numele tău*","form.name_ph":"Ion Popescu","form.type":"Tip de proiect","form.msg":"Mesaj","form.msg_ph":"Mesajul tău","form.send":"Trimite mesajul","form.tiny":'Trimițând, ești de acord cu <a href="/terms.html">Termenii</a> și <a href="/privacy.html">Politica de confidențialitate</a>.',
  "form.types":["Identitate de brand","Site (Webflow)","UI/UX / produs","Altceva"],
  "talk.t":"Hai să vorbim.","talk.p":'Povestește-ne despre proiectul tău<span class="muted">—fie că e un brand, un site sau un produs.</span>',"talk.f1":"Răspuns rapid.","talk.f1p":"Dacă ești gata să creăm și să colaborăm, ne-ar plăcea să auzim de la tine.","talk.ask":"Scrie-mi direct","talk.f2":"Pași clari.","talk.f2p":"După primul apel, primești un plan și un calendar clar.",
- "f.nav":"Navigare","f.home":"Acasă","f.legal":"Politica de confidențialitate · Termeni",
+ "f.nav":"Navigare","f.home":"Acasă","f.legal":'<a href="/privacy.html">Politica de confidențialitate</a> · <a href="/terms.html">Termeni</a>',
  services:[
   ["Identitate de brand","Logo-uri, sisteme vizuale și ghiduri de brand care te fac recognoscibil peste tot — de la ambalaj la produs.",["Strategie","Logo","Identitate vizuală","Brand book"]],
   ["UI/UX &amp; product design","Interfețe pentru SaaS, aplicații și dashboard-uri: research, flow-uri, design systems și handoff impecabil.",["Research","Wireframes","Design systems","Prototipare"]],
@@ -110,7 +110,7 @@ $$('#mm a').forEach(a=>a.onclick=()=>document.body.classList.remove('menu-open')
 $('#form').onsubmit=e=>{
   e.preventDefault(); const f=new FormData(e.target);
   const body=`${f.get('msg')||''}\n\n— ${f.get('name')} (${f.get('email')})`;
-  location.href=`mailto:hello@creative94.com?subject=${encodeURIComponent('New project — '+f.get('name'))}&body=${encodeURIComponent(body)}`;
+  location.href=`mailto:hi@creative94.com?subject=${encodeURIComponent('New project — '+f.get('name'))}&body=${encodeURIComponent(body)}`;
 };
 
 /* scroll reveal */
